@@ -33,3 +33,11 @@ directory on the path from `/` to the key).
    * While both Circuit and Consul have a consistent views of the entire namespace, as seen from any one server, the circuit does not have to worry about replication of values, as it is the user's responsibility to make placement choices.
 
    * As a result, the circuit networking, health, discovery and consistency protocols are much simpler than Consul's, while just as robust in preserving consistency during high host churn.
+
+More technical differences
+
+* It seems that because the key/value pairs' placement is not exposed to the Consul user (and therefore
+Consul is responsible for its replication), Consul requires more complex/heterogenous protocols for the
+one- vs multi-datacenter case.
+
+* The circuit handles one- and multi- datacenter scenarios out-of-the-box and with no different treatment (i.e. deployment configuration) required.
