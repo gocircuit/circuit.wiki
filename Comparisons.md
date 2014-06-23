@@ -6,7 +6,7 @@ semantic difference.
 
 ### Similarities
 
-* Both are truly distributed
+* Both are truly distributed (no host is distinguishably more important to the circuit than any other)
 * Both support host membership and health information in real-time
 * Both afford a simple configuration-less start command (for hardware provisioning engineers)
 * Both afford real-time execution, communication and synchronization primitives, which
