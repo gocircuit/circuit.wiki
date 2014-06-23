@@ -34,7 +34,7 @@ directory on the path from `/` to the key).
 
    * As a result, the circuit networking, health, discovery and consistency protocols are much simpler than Consul's, while just as robust in preserving consistency during high host churn.
 
-More technical differences
+### More technical aspects
 
 * It seems that because the key/value pairs' placement is not exposed to the Consul user (and therefore
 Consul is responsible for its replication), Consul requires more complex/heterogenous protocols for the
