@@ -20,4 +20,10 @@ I'll use the key/value language below.
 * Circuit uniformly treats processes, channels, data, etc. as values of different types -- i.e.
 with different sets of methods -- but placed in the same global namespace.
 (I am not certain what is the case with Consul.)
-* 
+
+* Every key/value pair is stored and maintained by exactly one circuit server.
+This is a far-reaching difference:
+
+   * Circuit exposes the physical placement (which circuit server maintains the object)
+of a value as part of its key name (it is the first
+subdirectory of root on the path to the key). 
