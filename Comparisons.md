@@ -26,4 +26,8 @@ This is a far-reaching difference:
 
    * Circuit exposes the physical placement (which circuit server maintains the object)
 of a value as part of its key name (it is the first
-subdirectory of root on the path to the key). 
+directory on the path from `/` to the key).
+
+   * While both Circuit and Consul have a consistent views of the entire namespace, as seen from any one server, the circuit does not have to worry about replication of values, as it is the user's responsibility to make placement choices.
+
+   * As a result, the circuit networking, health, discovery and consistency protocols are much simpler than Consul's, while just as robust in preserving consistency during high host churn.
