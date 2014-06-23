@@ -1,6 +1,8 @@
 ## Circuit vs. Consul
 
-Circuit and consul look mostly the same with one major difference.
+[Circuit](https://github.com/gocircuit/circuit) and 
+[Consul](https://github.com/hashicorp/consul) look largely the same except for one
+semantic difference.
 
 ### Similarities
 
