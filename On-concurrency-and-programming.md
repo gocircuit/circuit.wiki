@@ -1,10 +1,10 @@
 I've often been asked:
 
-*** “Does your CSP system support the Actor model?”.
+  “Does your CSP system support the Actor model?”.
 
 This question is identical to:
 
-*** “Are apples good for a fruit?”
+  “Are apples good for a fruit?”
 
 Hoare's Communicating Sequential Process (CSP) _concurrency model_ is an abstraction
 of the world, whereby you can afford multiple places of sequential algorithmic
