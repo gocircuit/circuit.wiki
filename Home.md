@@ -7,7 +7,7 @@ Welcome to the circuit!
 
 ## Discussions
 
-* [On concurrency and programming]()
+* [On concurrency and programming](https://github.com/gocircuit/circuit/wiki/On-concurrency-and-programming)
 
 ## Circuit elements
 
