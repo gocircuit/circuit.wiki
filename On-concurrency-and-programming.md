@@ -23,7 +23,7 @@ The Actor model, for instance, is a confusion between two meanings (and the enti
 
 * It can mean that the behavior of a CSP app is codified by a single
 program with a 3rd-person (omniscient) point-of-view, (obviously supported by
-some unspecified supporting runtime).
+some unspecified runtime).
 
 So, to the question, “How does Circuit relate to the Actor Programming Model?”, the answer is:
 One can wrap the circuit API (which is an “assembler for the cloud”) into an Actor-based
