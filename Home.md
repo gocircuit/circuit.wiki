@@ -5,6 +5,10 @@ Welcome to the circuit!
 * [Circuit vs. Consul](https://github.com/gocircuit/circuit/wiki/Comparisons)
 * Circuit vs. Zookeeper
 
+## Discussions
+
+* [On concurrency and programming]()
+
 ## Circuit elements
 
 * Server
