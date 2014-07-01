@@ -28,3 +28,6 @@ some unspecified runtime).
 So, to the question, “How does Circuit relate to the Actor Programming Model?”, the answer is:
 One can wrap the circuit API (which is an “assembler for the cloud”) into an Actor-based
 Linguistic, or any other one for that matter.
+
+The circuit is just a runtime with an API, like a CPU with an assembly language.
+Higher-level abstractions are to follow.
