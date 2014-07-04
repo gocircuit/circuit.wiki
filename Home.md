@@ -7,6 +7,7 @@ Welcome to the circuit!
 
 ## Discussions
 
+* [How to write circuit bindings for other languages]()
 * [On concurrency and programming](https://github.com/gocircuit/circuit/wiki/On-concurrency-and-programming)
 
 ## Circuit elements
