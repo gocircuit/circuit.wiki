@@ -2,7 +2,7 @@ Circuit documentation
 
 ## Comparison with other systems
 
-* [Circuit vs. Consul](https://github.com/gocircuit/circuit/wiki/Comparisons)
+* [[Circuit vs. Consul]]
 
 ## Discussions
 
